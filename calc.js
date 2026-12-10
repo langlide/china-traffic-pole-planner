@@ -1,7 +1,7 @@
 /* LANGLIDE China traffic pole planner - pure selection core (browser + node). Preliminary estimate only. */
 (function (root) {
   'use strict';
-  var VERSION = '1.0.0';
+  var VERSION = '1.1.0';
   function w0FromV(v) { return v * v / 1600; }               // GB 50009-2012 appendix E
   function muZ(z, K, alpha, zmin) { return K * Math.pow(Math.max(z, zmin) / 10, alpha); } // K, alpha, zmin are user inputs
   // poles: [{code, category, p:{height, arm, wind, wind_area}}]; req: {type, arm, area, v0, K, alpha, zmin, bz, ma}

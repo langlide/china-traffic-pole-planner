@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "frozen_from": "formulas of v1.0.0",
  "note": "Expected values frozen from the v1.0.0 formulas; any change requires a deliberate re-freeze and a version bump.",
  "cases": [
@@ -1772,5 +1772,6 @@
    ],
    "expected": 1
   }
- ]
+ ],
+ "restamped_from": "1.0.0"
 }

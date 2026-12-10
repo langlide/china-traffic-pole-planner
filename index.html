@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>交通标志杆 / 信号灯杆 / 电警卡口杆选型规划器 v1.0.0 · LANGLIDE</title>
+<title>交通标志杆 / 信号灯杆 / 电警卡口杆选型规划器 v1.1.0 · LANGLIDE</title>
 <meta name="description" content="Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive. JTG D81 / GB 14886 / GA/T 6 m 单悬臂标志杆、信号灯杆、电警卡口杆选型与基础预埋接口（langlide.com 真实 LLD-* 型号）">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
@@ -13,8 +13,8 @@
  "url": "https://github.com/langlide/china-traffic-pole-planner",
  "license": "MIT",
  "isBasedOn": "https://langlide.com/ai/catalog.json",
- "version": "1.0.0",
- "dateModified": "2026-12-09",
+ "version": "1.1.0",
+ "dateModified": "2026-12-10",
  "publisher": {
   "@type": "Organization",
   "@id": "https://langlide.com/#organization",
@@ -42,8 +42,8 @@
  "citation": "https://langlide.com/ai/catalog.json"
 }
 </script></head>
-<body><header><h1>交通标志杆 / 信号灯杆 / 电警卡口杆选型规划器 <small id="ver" data-version="1.0.0">v1.0.0</small></h1><p class="pos">Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive</p><p>JTG D81 / GB 14886 / GA/T 6 m 单悬臂标志杆、信号灯杆、电警卡口杆选型与基础预埋接口（langlide.com 真实 LLD-* 型号）</p>
-<p class="src">数据来源 Data source: <a href="https://langlide.com/ai/catalog.json">langlide.com/ai/catalog.json</a> · generation <b id="gen">102</b> · 发布方 Publisher: <a href="https://langlide.com/">江苏朗利德光电有限公司</a></p></header>
+<body><header><h1>交通标志杆 / 信号灯杆 / 电警卡口杆选型规划器 <small id="ver" data-version="1.1.0">v1.1.0</small></h1><p class="pos">Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive</p><p>JTG D81 / GB 14886 / GA/T 6 m 单悬臂标志杆、信号灯杆、电警卡口杆选型与基础预埋接口（langlide.com 真实 LLD-* 型号）</p>
+<p class="src">数据来源 Data source: <a href="https://langlide.com/ai/catalog.json">langlide.com/ai/catalog.json</a> · generation <b id="gen">104</b> · 发布方 Publisher: <a href="https://langlide.com/">江苏朗利德光电有限公司</a></p></header>
 <main><fieldset><legend>需求 Requirements (用户输入 user inputs)</legend>
 <label>杆型<select id="ty"><option value="all">全部 All</option><option value="sign-pole">交通标志杆 sign-pole</option><option value="signal-pole">信号灯杆 signal-pole</option><option value="enforcement-pole">电警/卡口杆 enforcement-pole</option><option value="ai-capture">AI 抓拍一体杆 ai-capture</option><option value="monitor-pole">监控杆 monitor-pole</option></select></label>
 <label>所需悬臂 (m)<input id="arm" type="number" step="0.5" value="3"></label><label>牌面/设备迎风面积 (m²)<input id="area" type="number" step="0.1" value="1.0"></label>
@@ -51,5 +51,5 @@
 <label>K<input id="K" type="number" step="0.001"></label><label>α<input id="alpha" type="number" step="0.01"></label><label>z_min (m)<input id="zmin" type="number" step="1"></label>
 <label>βz<input id="bz" type="number" step="0.05" value="1.5"></label><label>μs(牌面)<input id="ma" type="number" step="0.05" value="1.3"></label></fieldset><section id="out"></section></main>
 <footer><p class="warn">⚠️ 初步估算，须由具备资质的注册工程师复核；仅依据中国国家/行业标准，不表示与 EN / AASHTO / UL 等效；基本风速、系数与设计强度均为用户输入。<br>Preliminary estimate only; licensed-engineer review required. Chinese standards only; no equivalence to EN / AASHTO / UL is claimed; coefficients and strengths are user inputs.</p>
-<p>Version <span class="footver">v1.0.0</span> · © 江苏朗利德光电有限公司 · <a href="https://langlide.com/">langlide.com</a></p></footer>
+<p>Version <span class="footver">v1.1.0</span> · © 江苏朗利德光电有限公司 · <a href="https://langlide.com/">langlide.com</a></p></footer>
 <script src="calc.js"></script><script src="app.js"></script></body></html>

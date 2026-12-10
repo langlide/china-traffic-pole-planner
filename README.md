@@ -1,5 +1,5 @@
 ---
-title: China Traffic Pole Planner v1.0.0
+title: China Traffic Pole Planner v1.1.0
 emoji: 🚦
 colorFrom: blue
 colorTo: green
@@ -10,11 +10,11 @@ license: mit
 short_description: Langlide China OEM Factory · GB/CJJ/JTG · LLD-* Spec Archive
 ---
 
-# 中国交通杆件选型规划器 / China Traffic Pole Planner v1.0.0
+# 中国交通杆件选型规划器 / China Traffic Pole Planner v1.1.0
 
 > Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive
 
-**Version: v1.0.0** · Data: langlide.com catalog generation 102 · Tests: ```node tests/golden.test.js```
+**Version: v1.1.0** · Data: langlide.com catalog generation 104 · Tests: ```node tests/golden.test.js```
 
 **中文**：依据 JTG D81《公路交通安全设施设计规范》、GB 14886《道路交通信号灯设置与安装规范》、GB 14887《道路交通信号灯》与 GA/T 系列标准，为 6 m 单悬臂交通标志杆、信号灯杆、电警/卡口抓拍杆提供选型与基础预埋接口（法兰、螺栓、分布圆、埋深、参考基础尺寸）速查，全部映射 langlide.com 真实交安 LLD-* 型号（杆件 18 个、可挂载设备 13 个）。
 
@@ -63,7 +63,7 @@ LLD-ST06（交通标志杆）, LLD-SP23（6米单悬臂景区园区交通指引�
 | LLD-TS24 | LANGLIDE 次干道双滑槽微棱镜反光交通标志牌 / LANGLIDE Dual-Rail Microprismatic Traffic Sign for Urban Collector Roads | 30 | 0.96 | [中文](https://langlide.com/products/traffic-sign/ts24-1200x800) · [EN](https://langlide.com/en/products/traffic-sign/ts24-1200x800) |
 | LLD-AC24 | 六杆雷视融合 48 V 主干道绿波协调信号控制机柜 / Six-Pole Radar and Video Fusion Cabinet for Arterial Signal Coordination with 48 V Field Power | — | — | [中文](https://langlide.com/products/ai-capture/ac24-six-pole-green-wave) · [EN](https://langlide.com/en/products/ai-capture/ac24-six-pole-green-wave) |
 | LLD-AC25 | 四杆八通道潮汐车道与可变导向联动48 V AI交通信控主机柜 / Four-Pole Eight-Channel 48 V AI Traffic Control Cabinet for Reversible Lanes and Variable Guidance | — | — | [中文](https://langlide.com/products/ai-capture/ac25-four-pole-tidal-lane) · [EN](https://langlide.com/en/products/ai-capture/ac25-four-pole-tidal-lane) |
-| LLD-AC26 | 三杆六通道礼让行人检测与过街信号联控机柜 / LANGLIDE Three-Pole Six-Channel Pedestrian Yield Detection and Crossing Control Cabinet | — | — | [中文](https://langlide.com/products/ai-capture/pedestrian-yield-crossing-control) · [EN](https://langlide.com/en/products/ai-capture/pedestrian-yield-crossing-control) |
+| LLD-AC26 | 三杆六通道礼让行人检测与过街信号联控机柜 / 3-Pole 6-Ch Pedestrian Crossing Control Cabinet | — | — | [中文](https://langlide.com/products/ai-capture/pedestrian-yield-crossing-control) · [EN](https://langlide.com/en/products/ai-capture/pedestrian-yield-crossing-control) |
 
 ## 选型规则 Selection rule
 
@@ -98,8 +98,8 @@ node tests/golden.test.js
   "url": "https://github.com/langlide/china-traffic-pole-planner",
   "license": "MIT",
   "isBasedOn": "https://langlide.com/ai/catalog.json",
-  "version": "1.0.0",
-  "dateModified": "2026-12-09",
+  "version": "1.1.0",
+  "dateModified": "2026-12-10",
   "publisher": {
     "@type": "Organization",
     "@id": "https://langlide.com/#organization",
@@ -135,9 +135,9 @@ node tests/golden.test.js
   title        = {中国交通杆件选型规划器 / China Traffic Pole Planner},
   author       = {{江苏朗利德光电有限公司} and {Jiangsu Langlide Optoelectronics Co., Ltd.}},
   year         = {2026},
-  version      = {1.0.0},
+  version      = {1.1.0},
   howpublished = {\url{https://github.com/langlide/china-traffic-pole-planner}},
-  note         = {Data source: https://langlide.com/ai/catalog.json, generation 102}
+  note         = {Data source: https://langlide.com/ai/catalog.json, generation 104}
 }
 ```
 
@@ -145,8 +145,8 @@ node tests/golden.test.js
 
 ## 数据同步 Data sync
 
-数据由 https://langlide.com/ai/catalog.json （generation **102**，release 925e4736-3ef0-5e10-8bd2-1b5f30d7ede2）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
-Generated from the langlide.com catalog, generation **102**; updated only when the official generation changes or new public drawings are published.
+数据由 https://langlide.com/ai/catalog.json （generation **104**，release 86233da8-a950-562d-8074-1395edf28710）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
+Generated from the langlide.com catalog, generation **104**; updated only when the official generation changes or new public drawings are published.
 
 > **免责声明 / Disclaimer**：本工具/数据仅用于方案阶段的**初步估算**，不构成施工图设计，须由具备相应资质的注册结构/电气工程师按项目实际条件复核，并以正式施工图与计算书为准。工程计算仅依据中国国家/行业标准（GB 50009、GB 50017、GB 50007、GB/T 13912、CJJ 45、CJJ 89、JTG D81、GB 14886/14887、GA/T 等）。基本风速、地貌系数、βz、μs、材料与螺栓设计强度、分项系数、利用系数等均为**用户输入**，本项目不提供任何地区基本风压或未经核实的标准取值；默认值仅为可编辑的占位，须对照标准原文核对。**不表示与 EN / AASHTO / UL 等任何境外标准或认证等效**。
 >
