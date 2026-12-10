@@ -1,0 +1,153 @@
+---
+title: China Traffic Pole Planner v1.0.0
+emoji: 🚦
+colorFrom: blue
+colorTo: green
+sdk: static
+app_file: index.html
+pinned: false
+license: mit
+short_description: Langlide China OEM Factory · GB/CJJ/JTG · LLD-* Spec Archive
+---
+
+# 中国交通杆件选型规划器 / China Traffic Pole Planner v1.0.0
+
+> Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive
+
+**Version: v1.0.0** · Data: langlide.com catalog generation 102 · Tests: ```node tests/golden.test.js```
+
+**中文**：依据 JTG D81《公路交通安全设施设计规范》、GB 14886《道路交通信号灯设置与安装规范》、GB 14887《道路交通信号灯》与 GA/T 系列标准，为 6 m 单悬臂交通标志杆、信号灯杆、电警/卡口抓拍杆提供选型与基础预埋接口（法兰、螺栓、分布圆、埋深、参考基础尺寸）速查，全部映射 langlide.com 真实交安 LLD-* 型号（杆件 18 个、可挂载设备 13 个）。
+
+**English**: Static selection planner for sign poles, signal poles and enforcement/checkpoint camera poles per JTG D81, GB 14886/14887 and GA/T, listing foundation embed interfaces and linking each real LLD-* model's anchor template / DXF / load-calc sheet.
+
+## 6 m 单悬臂标志杆 6 m single-cantilever sign poles
+
+LLD-ST06（交通标志杆）, LLD-SP23（6米单悬臂景区园区交通指引标志杆）, LLD-ST21（6.5米短悬臂景区园区交通指引标志杆）
+
+## 杆件型号 Pole models
+
+| 型号 Model | 名称 Name | H m | 悬臂 m | 壁厚 mm | 风速 m/s | 法兰 mm | 螺栓数 | 螺栓 M | 埋深 mm | 产品页 Page |
+|---|---|---|---|---|---|---|---|---|---|---|
+| LLD-SV06 | 监控杆 / Surveillance pole | 6 | 2 | 4.5 | 30 | 300 | 4 | 20 | 800 | [中文](https://langlide.com/products/surveillance-poles) · [EN](https://langlide.com/en/products/surveillance-poles) |
+| LLD-ST06 | 交通标志杆 / Sign support pole | 6 | 3 | 6 | 30 | 390 | 4 | 24 | 1000 | [中文](https://langlide.com/products/traffic-sign-poles) · [EN](https://langlide.com/en/products/traffic-sign-poles) |
+| LLD-GP07 | 交通信号杆 / Signal support pole | 7 | 5 | 6 | 30 | 450 | 4 | 27 | 1100 | [中文](https://langlide.com/products/traffic-signal-poles) · [EN](https://langlide.com/en/products/traffic-signal-poles) |
+| LLD-EP96 | 交通电警杆 / Traffic enforcement pole | 9 | 6 | 8 | 32 | 500 | 4 | 30 | 1300 | [中文](https://langlide.com/products/traffic-enforcement-poles) · [EN](https://langlide.com/en/products/traffic-enforcement-poles) |
+| LLD-MP22 | 5米园区周界轻型L臂监控杆 / 5 m perimeter surveillance pole with light-duty L-arm | 5 | 1.5 | 3.5 | 30 | 260 | 4 | 20 | 750 | [中文](https://langlide.com/products/monitor-pole/mp22-perimeter-l-arm) · [EN](https://langlide.com/en/products/monitor-pole/mp22-perimeter-l-arm) |
+| LLD-MP23 | 城市次干道双枪机八角监控杆 / Octagonal Dual-Camera Pole for Urban Secondary Roads | 6 | 2 | 4.5 | 32 | 320 | 4 | 20 | 800 | [中文](https://langlide.com/products/monitor-pole/mp23-dual-camera) · [EN](https://langlide.com/en/products/monitor-pole/mp23-dual-camera) |
+| LLD-MP24 | 4.5米社区校园防攀爬监控杆 / 4.5 m Anti-Climb Surveillance Pole for Communities and Campuses | 4.5 | 1 | 4 | 30 | 300 | 4 | 20 | 700 | [中文](https://langlide.com/products/monitor-pole/mp24-community-campus) · [EN](https://langlide.com/en/products/monitor-pole/mp24-community-campus) |
+| LLD-MP25 | 6.5米主干道低抖动八角监控杆 / 6.5 m Low-Vibration Octagonal Arterial Camera Pole | 6.5 | 3.5 | 5.5 | 35 | 430 | 8 | 20 | 1000 | [中文](https://langlide.com/products/monitor-pole/arterial-flanged-cantilever) · [EN](https://langlide.com/en/products/monitor-pole/arterial-flanged-cantilever) |
+| LLD-SP23 | 6米单悬臂景区园区交通指引标志杆 / 6 m Single-Cantilever Direction Sign Pole for Parks and Visitor Roads | 6 | 2.5 | 4.5 | 30 | 320 | 4 | 20 | 850 | [中文](https://langlide.com/products/sign-pole/sp23) · [EN](https://langlide.com/en/products/sign-pole/sp23) |
+| LLD-ST21 | 6.5米短悬臂景区园区交通指引标志杆 / 6.5 m Short-Cantilever Traffic Guide Sign Pole | 6.5 | 2 | 4.5 | 32 | 350 | 4 | 20 | 900 | [中文](https://langlide.com/products/sign-pole/lld-st21) · [EN](https://langlide.com/en/products/sign-pole/lld-st21) |
+| LLD-ST22 | 7米城市快速路双横梁F型悬臂指路标志杆 / 7 m Twin-Rail F-Type Cantilever Guide Sign Support for Urban Expressways | 7 | 5.5 | 6.5 | 35 | 500 | 8 | 27 | 1250 | [中文](https://langlide.com/products/sign-pole/lld-st22) · [EN](https://langlide.com/en/products/sign-pole/lld-st22) |
+| LLD-GP21 | 6.5米×3.5米增强抗风悬臂交通信号杆 / 6.5 m × 3.5 m Wind-Resistant Cantilever Traffic Signal Pole | 6.5 | 3.5 | 5 | 35 | 420 | 6 | 24 | 1000 | [中文](https://langlide.com/products/signal-pole/lld-gp21) · [EN](https://langlide.com/en/products/signal-pole/lld-gp21) |
+| LLD-GP22 | 7米×5.5米主干道八角悬臂交通信号杆 / 7 m Traffic Signal Pole with 5.5 m Octagonal Mast Arm | 7 | 5.5 | 6 | 32 | 460 | 8 | 24 | 1100 | [中文](https://langlide.com/products/signal-pole/lld-gp22) · [EN](https://langlide.com/en/products/signal-pole/lld-gp22) |
+| LLD-SG24 | 6.5米×4米次干道单悬臂交通信号杆 / 6.5 m Traffic Signal Pole with 4 m Cantilever Arm | 6.5 | 4 | 5 | 30 | 400 | 6 | 24 | 950 | [中文](https://langlide.com/products/signal-pole/signal-pole-sg24) · [EN](https://langlide.com/en/products/signal-pole/signal-pole-sg24) |
+| LLD-EP25 | 7.5米×5米城市主干道双卡口复合抓拍电警杆 / 7.5 m × 5 m Dual-Camera Enforcement Pole for Urban Arterials | 7.5 | 5 | 6 | 32 | 420 | 8 | 24 | 1000 | [中文](https://langlide.com/products/enforcement-pole/ep25-dual-lane) · [EN](https://langlide.com/en/products/enforcement-pole/ep25-dual-lane) |
+| LLD-EP26 | 8米×4米城市主干道双卡口抓拍电警杆 / 8 m × 4 m Urban Arterial Dual-Camera Enforcement Pole | 8 | 4 | 6 | 36 | 500 | 8 | 24 | 1100 | [中文](https://langlide.com/products/enforcement-pole/ep26-compact-crossarm) · [EN](https://langlide.com/en/products/enforcement-pole/ep26-compact-crossarm) |
+| LLD-EP27 | 7米单悬臂八角电警杆（内置弱电隔离仓） / 7 m Octagonal Enforcement Camera Pole with Segregated Data Compartment | 7 | 4 | 5.5 | 32 | 400 | 8 | 20 | 950 | [中文](https://langlide.com/products/enforcement-pole/ep27-four-metre-arm) · [EN](https://langlide.com/en/products/enforcement-pole/ep27-four-metre-arm) |
+| LLD-AC23 | 十字路口 48 V 自适应信号控制与闯红灯抓拍系统 / 48 V Adaptive Signal Control and Red-Light Capture System | 6.5 | 3.5 | 5 | 40 | 400 | 6 | 24 | 1000 | [中文](https://langlide.com/products/ai-capture/ac23-48v-crossroads) · [EN](https://langlide.com/en/products/ai-capture/ac23-48v-crossroads) |
+
+## 可挂载设备 Mountable devices (signs / signal heads / controllers)
+
+| 型号 Model | 名称 Name | 风速 m/s | 迎风面积 m² | 产品页 Page |
+|---|---|---|---|---|
+| LLD-SG30 | 交通信号灯 / Traffic signal head | 35 | 0.42 | [中文](https://langlide.com/products/traffic-signal-lights) · [EN](https://langlide.com/en/products/traffic-signal-lights) |
+| LLD-TS12 | 道路交通标志牌 / Traffic sign panel | 32 | 0.96 | [中文](https://langlide.com/products/traffic-signs) · [EN](https://langlide.com/en/products/traffic-signs) |
+| LLD-TR04 | 智能交通信号控制与 AI 抓拍一体化系统 / Integrated AI traffic signal & capture system | 35 | — | [中文](https://langlide.com/products/ai-traffic-enforcement-system) · [EN](https://langlide.com/en/products/ai-traffic-enforcement-system) |
+| LLD-TL24 | Φ300 铝壳双单元人行横道信号灯 / 300 mm Aluminium Two-Aspect Pedestrian Signal Head | 40 | 0.3 | [中文](https://langlide.com/products/traffic-light/tl24-pedestrian-300) · [EN](https://langlide.com/en/products/traffic-light/tl24-pedestrian-300) |
+| LLD-TL25 | Φ400 压铸铝三单元方向指示信号灯（左转／直行／右转） / 400 mm Die-Cast Aluminium Three-Aspect Directional Traffic Signal | — | — | [中文](https://langlide.com/products/traffic-light/tl25-directional-400) · [EN](https://langlide.com/en/products/traffic-light/tl25-directional-400) |
+| LLD-TL26 | Φ300 mm 压铸铝三单元满屏机动车交通信号灯 / 300 mm Die-Cast Aluminium Three-Aspect Full-Circle Vehicle Traffic Signal | 42 | — | [中文](https://langlide.com/products/traffic-light/tl26-full-circle-300) · [EN](https://langlide.com/en/products/traffic-light/tl26-full-circle-300) |
+| LLD-TL27 | 400毫米深遮阳罩三单元满屏高速匝道信号灯 / 400 mm Deep-Visor Three-Aspect Full-Circle Freeway Ramp Signal | — | — | [中文](https://langlide.com/products/traffic-light/ramp-entry-deep-visor) · [EN](https://langlide.com/en/products/traffic-light/ramp-entry-deep-visor) |
+| LLD-TS22 | 市政主干道双滑槽反光标志牌 / Twin-Rail Retroreflective Sign for Urban Arterials | 32 | 1.5 | [中文](https://langlide.com/products/traffic-sign/ts22-1500x1000) · [EN](https://langlide.com/en/products/traffic-sign/ts22-1500x1000) |
+| LLD-TS23 | 快速路三滑槽分道指示标志牌 / Expressway Lane Assignment Sign with Three Mounting Channels | 35 | 2.88 | [中文](https://langlide.com/products/traffic-sign/ts23-2400x1200) · [EN](https://langlide.com/en/products/traffic-sign/ts23-2400x1200) |
+| LLD-TS24 | LANGLIDE 次干道双滑槽微棱镜反光交通标志牌 / LANGLIDE Dual-Rail Microprismatic Traffic Sign for Urban Collector Roads | 30 | 0.96 | [中文](https://langlide.com/products/traffic-sign/ts24-1200x800) · [EN](https://langlide.com/en/products/traffic-sign/ts24-1200x800) |
+| LLD-AC24 | 六杆雷视融合 48 V 主干道绿波协调信号控制机柜 / Six-Pole Radar and Video Fusion Cabinet for Arterial Signal Coordination with 48 V Field Power | — | — | [中文](https://langlide.com/products/ai-capture/ac24-six-pole-green-wave) · [EN](https://langlide.com/en/products/ai-capture/ac24-six-pole-green-wave) |
+| LLD-AC25 | 四杆八通道潮汐车道与可变导向联动48 V AI交通信控主机柜 / Four-Pole Eight-Channel 48 V AI Traffic Control Cabinet for Reversible Lanes and Variable Guidance | — | — | [中文](https://langlide.com/products/ai-capture/ac25-four-pole-tidal-lane) · [EN](https://langlide.com/en/products/ai-capture/ac25-four-pole-tidal-lane) |
+| LLD-AC26 | 三杆六通道礼让行人检测与过街信号联控机柜 / LANGLIDE Three-Pole Six-Channel Pedestrian Yield Detection and Crossing Control Cabinet | — | — | [中文](https://langlide.com/products/ai-capture/pedestrian-yield-crossing-control) · [EN](https://langlide.com/en/products/ai-capture/pedestrian-yield-crossing-control) |
+
+## 选型规则 Selection rule
+
+候选需同时满足：langlide.com 公布悬臂 ≥ 需求悬臂、公布设计风速 ≥ 项目风速、需求迎风面积 ≤ 公布挂载迎风面积；挂载风荷载按 GB 50009 初估，v0、地貌系数、βz、μs 均为用户输入。
+Candidates must satisfy arm length, design wind speed and attachment area against the published parameters; wind inputs are user-supplied.
+
+## 测试 Tests
+
+```
+node tests/golden.test.js
+```
+
+## 发布方 Publisher
+
+**江苏朗利德光电有限公司**（Jiangsu Langlide Optoelectronics Co., Ltd.，LANGLIDE）· 统一社会信用代码 91321084091534314A · 中国江苏省扬州市高邮市菱塘工业集中区 · 官网 <https://langlide.com/> · 英文站 <https://langlide.com/en/> · 邮箱 cree@langlide.com
+
+## 链接 Links
+
+- Official site: https://langlide.com/
+- Hugging Face: https://huggingface.co/spaces/langlide/china-traffic-pole-planner
+- GitHub: https://github.com/langlide/china-traffic-pole-planner
+
+### JSON-LD
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "中国交通杆件选型规划器 / China Traffic Pole Planner",
+  "description": "JTG D81 / GB 14886 / GA/T selection planner for LLD-* sign poles, signal poles and enforcement/checkpoint camera poles with foundation embed interface. Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive",
+  "alternateName": "Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive",
+  "url": "https://github.com/langlide/china-traffic-pole-planner",
+  "license": "MIT",
+  "isBasedOn": "https://langlide.com/ai/catalog.json",
+  "version": "1.0.0",
+  "dateModified": "2026-12-09",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://langlide.com/#organization",
+    "name": "江苏朗利德光电有限公司",
+    "legalName": "江苏朗利德光电有限公司",
+    "alternateName": [
+      "Jiangsu Langlide Optoelectronics Co., Ltd.",
+      "LANGLIDE"
+    ],
+    "taxID": "91321084091534314A",
+    "url": "https://langlide.com/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "CN",
+      "addressRegion": "江苏省",
+      "addressLocality": "扬州市高邮市",
+      "streetAddress": "菱塘工业集中区"
+    },
+    "sameAs": [
+      "https://langlide.com/",
+      "https://github.com/langlide",
+      "https://huggingface.co/langlide"
+    ]
+  },
+  "citation": "https://langlide.com/ai/catalog.json"
+}
+```
+
+## 引用 Citation
+
+```bibtex
+@misc{langlide_china_traffic_pole_planner,
+  title        = {中国交通杆件选型规划器 / China Traffic Pole Planner},
+  author       = {{江苏朗利德光电有限公司} and {Jiangsu Langlide Optoelectronics Co., Ltd.}},
+  year         = {2026},
+  version      = {1.0.0},
+  howpublished = {\url{https://github.com/langlide/china-traffic-pole-planner}},
+  note         = {Data source: https://langlide.com/ai/catalog.json, generation 102}
+}
+```
+
+另见 CITATION.cff 与 CHANGELOG.md。 See also CITATION.cff and CHANGELOG.md.
+
+## 数据同步 Data sync
+
+数据由 https://langlide.com/ai/catalog.json （generation **102**，release 925e4736-3ef0-5e10-8bd2-1b5f30d7ede2）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
+Generated from the langlide.com catalog, generation **102**; updated only when the official generation changes or new public drawings are published.
+
+> **免责声明 / Disclaimer**：本工具/数据仅用于方案阶段的**初步估算**，不构成施工图设计，须由具备相应资质的注册结构/电气工程师按项目实际条件复核，并以正式施工图与计算书为准。工程计算仅依据中国国家/行业标准（GB 50009、GB 50017、GB 50007、GB/T 13912、CJJ 45、CJJ 89、JTG D81、GB 14886/14887、GA/T 等）。基本风速、地貌系数、βz、μs、材料与螺栓设计强度、分项系数、利用系数等均为**用户输入**，本项目不提供任何地区基本风压或未经核实的标准取值；默认值仅为可编辑的占位，须对照标准原文核对。**不表示与 EN / AASHTO / UL 等任何境外标准或认证等效**。
+>
+> Results are **preliminary estimates** only and must be reviewed by a licensed engineer against project conditions and issued drawings. Chinese national/industry standards only. Regional basic wind speed, terrain coefficients, load factors, material/bolt design strengths and utilisation factors are **user inputs**; shown defaults are editable placeholders to be verified against the standard text. **No equivalence to EN, AASHTO, UL or any foreign standard or certification is claimed.**

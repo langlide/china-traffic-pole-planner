@@ -1,0 +1,1776 @@
+{
+ "version": "1.0.0",
+ "frozen_from": "formulas of v1.0.0",
+ "note": "Expected values frozen from the v1.0.0 formulas; any change requires a deliberate re-freeze and a version bump.",
+ "cases": [
+  {
+   "name": "normal: 3 m arm, 1 m2 sign, 30 m/s, all types",
+   "poles": [
+    {
+     "code": "LLD-SV06",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 30,
+      "wind_area": 0.6
+     }
+    },
+    {
+     "code": "LLD-ST06",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 3,
+      "wind": 30,
+      "wind_area": 2
+     }
+    },
+    {
+     "code": "LLD-GP07",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5,
+      "wind": 30,
+      "wind_area": 1.8
+     }
+    },
+    {
+     "code": "LLD-EP96",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 9,
+      "arm": 6,
+      "wind": 32,
+      "wind_area": 2.4
+     }
+    },
+    {
+     "code": "LLD-MP22",
+     "category": "monitor-pole",
+     "p": {
+      "height": 5,
+      "arm": 1.5,
+      "wind": 30,
+      "wind_area": 0.12
+     }
+    },
+    {
+     "code": "LLD-MP23",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 0.22
+     }
+    },
+    {
+     "code": "LLD-MP24",
+     "category": "monitor-pole",
+     "p": {
+      "height": 4.5,
+      "arm": 1,
+      "wind": 30,
+      "wind_area": 0.15
+     }
+    },
+    {
+     "code": "LLD-SP23",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 2.5,
+      "wind": 30,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST21",
+     "category": "sign-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST22",
+     "category": "sign-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 35,
+      "wind_area": 4.5
+     }
+    },
+    {
+     "code": "LLD-GP21",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 35,
+      "wind_area": 0.7
+     }
+    },
+    {
+     "code": "LLD-GP22",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 32,
+      "wind_area": 1.6
+     }
+    },
+    {
+     "code": "LLD-SG24",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 4,
+      "wind": 30,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP25",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7.5,
+      "arm": 5,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-EP26",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 8,
+      "arm": 4,
+      "wind": 36,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP27",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7,
+      "arm": 4,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-AC23",
+     "category": "ai-capture",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 40,
+      "wind_area": 1.1
+     }
+    }
+   ],
+   "inputs": {
+    "type": "all",
+    "K": 1,
+    "alpha": 0.3,
+    "zmin": 10,
+    "bz": 1.5,
+    "ma": 1.3,
+    "arm": 3,
+    "area": 1,
+    "v0": 30
+   },
+   "expected": {
+    "rows": [
+     {
+      "code": "LLD-ST06",
+      "all": true,
+      "cA": true,
+      "cW": true,
+      "cS": true,
+      "Mk": 6.581250000000001
+     },
+     {
+      "code": "LLD-AC23",
+      "all": true,
+      "cA": true,
+      "cW": true,
+      "cS": true,
+      "Mk": 7.1296875
+     },
+     {
+      "code": "LLD-GP07",
+      "all": true,
+      "cA": true,
+      "cW": true,
+      "cS": true,
+      "Mk": 7.6781250000000005
+     },
+     {
+      "code": "LLD-GP22",
+      "all": true,
+      "cA": true,
+      "cW": true,
+      "cS": true,
+      "Mk": 7.6781250000000005
+     },
+     {
+      "code": "LLD-ST22",
+      "all": true,
+      "cA": true,
+      "cW": true,
+      "cS": true,
+      "Mk": 7.6781250000000005
+     },
+     {
+      "code": "LLD-EP96",
+      "all": true,
+      "cA": true,
+      "cW": true,
+      "cS": true,
+      "Mk": 9.871875000000001
+     },
+     {
+      "code": "LLD-MP24",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 4.9359375000000005
+     },
+     {
+      "code": "LLD-MP22",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 5.484375
+     },
+     {
+      "code": "LLD-MP23",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 6.581250000000001
+     },
+     {
+      "code": "LLD-ST21",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 7.1296875
+     },
+     {
+      "code": "LLD-SV06",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 6.581250000000001
+     },
+     {
+      "code": "LLD-SP23",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 6.581250000000001
+     },
+     {
+      "code": "LLD-GP21",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 7.1296875
+     },
+     {
+      "code": "LLD-EP26",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 8.775
+     },
+     {
+      "code": "LLD-EP27",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 7.6781250000000005
+     },
+     {
+      "code": "LLD-SG24",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 7.1296875
+     },
+     {
+      "code": "LLD-EP25",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 8.2265625
+     }
+    ]
+   }
+  },
+  {
+   "name": "normal: signal poles only, 4 m arm, 0.5 m2, 32 m/s",
+   "poles": [
+    {
+     "code": "LLD-SV06",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 30,
+      "wind_area": 0.6
+     }
+    },
+    {
+     "code": "LLD-ST06",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 3,
+      "wind": 30,
+      "wind_area": 2
+     }
+    },
+    {
+     "code": "LLD-GP07",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5,
+      "wind": 30,
+      "wind_area": 1.8
+     }
+    },
+    {
+     "code": "LLD-EP96",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 9,
+      "arm": 6,
+      "wind": 32,
+      "wind_area": 2.4
+     }
+    },
+    {
+     "code": "LLD-MP22",
+     "category": "monitor-pole",
+     "p": {
+      "height": 5,
+      "arm": 1.5,
+      "wind": 30,
+      "wind_area": 0.12
+     }
+    },
+    {
+     "code": "LLD-MP23",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 0.22
+     }
+    },
+    {
+     "code": "LLD-MP24",
+     "category": "monitor-pole",
+     "p": {
+      "height": 4.5,
+      "arm": 1,
+      "wind": 30,
+      "wind_area": 0.15
+     }
+    },
+    {
+     "code": "LLD-SP23",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 2.5,
+      "wind": 30,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST21",
+     "category": "sign-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST22",
+     "category": "sign-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 35,
+      "wind_area": 4.5
+     }
+    },
+    {
+     "code": "LLD-GP21",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 35,
+      "wind_area": 0.7
+     }
+    },
+    {
+     "code": "LLD-GP22",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 32,
+      "wind_area": 1.6
+     }
+    },
+    {
+     "code": "LLD-SG24",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 4,
+      "wind": 30,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP25",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7.5,
+      "arm": 5,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-EP26",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 8,
+      "arm": 4,
+      "wind": 36,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP27",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7,
+      "arm": 4,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-AC23",
+     "category": "ai-capture",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 40,
+      "wind_area": 1.1
+     }
+    }
+   ],
+   "inputs": {
+    "type": "signal-pole",
+    "K": 1,
+    "alpha": 0.3,
+    "zmin": 10,
+    "bz": 1.5,
+    "ma": 1.3,
+    "arm": 4,
+    "area": 0.5,
+    "v0": 32
+   },
+   "expected": {
+    "rows": [
+     {
+      "code": "LLD-GP22",
+      "all": true,
+      "cA": true,
+      "cW": true,
+      "cS": true,
+      "Mk": 4.368
+     },
+     {
+      "code": "LLD-GP21",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 4.056000000000001
+     },
+     {
+      "code": "LLD-SG24",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 4.056000000000001
+     },
+     {
+      "code": "LLD-GP07",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 4.368
+     }
+    ]
+   }
+  },
+  {
+   "name": "over-limit: 7 m arm requirement rejects every pole",
+   "poles": [
+    {
+     "code": "LLD-SV06",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 30,
+      "wind_area": 0.6
+     }
+    },
+    {
+     "code": "LLD-ST06",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 3,
+      "wind": 30,
+      "wind_area": 2
+     }
+    },
+    {
+     "code": "LLD-GP07",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5,
+      "wind": 30,
+      "wind_area": 1.8
+     }
+    },
+    {
+     "code": "LLD-EP96",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 9,
+      "arm": 6,
+      "wind": 32,
+      "wind_area": 2.4
+     }
+    },
+    {
+     "code": "LLD-MP22",
+     "category": "monitor-pole",
+     "p": {
+      "height": 5,
+      "arm": 1.5,
+      "wind": 30,
+      "wind_area": 0.12
+     }
+    },
+    {
+     "code": "LLD-MP23",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 0.22
+     }
+    },
+    {
+     "code": "LLD-MP24",
+     "category": "monitor-pole",
+     "p": {
+      "height": 4.5,
+      "arm": 1,
+      "wind": 30,
+      "wind_area": 0.15
+     }
+    },
+    {
+     "code": "LLD-SP23",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 2.5,
+      "wind": 30,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST21",
+     "category": "sign-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST22",
+     "category": "sign-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 35,
+      "wind_area": 4.5
+     }
+    },
+    {
+     "code": "LLD-GP21",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 35,
+      "wind_area": 0.7
+     }
+    },
+    {
+     "code": "LLD-GP22",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 32,
+      "wind_area": 1.6
+     }
+    },
+    {
+     "code": "LLD-SG24",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 4,
+      "wind": 30,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP25",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7.5,
+      "arm": 5,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-EP26",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 8,
+      "arm": 4,
+      "wind": 36,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP27",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7,
+      "arm": 4,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-AC23",
+     "category": "ai-capture",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 40,
+      "wind_area": 1.1
+     }
+    }
+   ],
+   "inputs": {
+    "type": "all",
+    "K": 1,
+    "alpha": 0.3,
+    "zmin": 10,
+    "bz": 1.5,
+    "ma": 1.3,
+    "arm": 7,
+    "area": 1,
+    "v0": 30
+   },
+   "expected": {
+    "rows": [
+     {
+      "code": "LLD-MP24",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 4.9359375000000005
+     },
+     {
+      "code": "LLD-MP22",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 5.484375
+     },
+     {
+      "code": "LLD-MP23",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 6.581250000000001
+     },
+     {
+      "code": "LLD-ST21",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 7.1296875
+     },
+     {
+      "code": "LLD-SV06",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 6.581250000000001
+     },
+     {
+      "code": "LLD-SP23",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 6.581250000000001
+     },
+     {
+      "code": "LLD-ST06",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 6.581250000000001
+     },
+     {
+      "code": "LLD-AC23",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 7.1296875
+     },
+     {
+      "code": "LLD-GP21",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 7.1296875
+     },
+     {
+      "code": "LLD-EP26",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 8.775
+     },
+     {
+      "code": "LLD-EP27",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 7.6781250000000005
+     },
+     {
+      "code": "LLD-SG24",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 7.1296875
+     },
+     {
+      "code": "LLD-EP25",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 8.2265625
+     },
+     {
+      "code": "LLD-GP07",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 7.6781250000000005
+     },
+     {
+      "code": "LLD-GP22",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 7.6781250000000005
+     },
+     {
+      "code": "LLD-ST22",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 7.6781250000000005
+     },
+     {
+      "code": "LLD-EP96",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": true,
+      "Mk": 9.871875000000001
+     }
+    ]
+   }
+  },
+  {
+   "name": "over-limit: 50 m/s project wind rejects every pole",
+   "poles": [
+    {
+     "code": "LLD-SV06",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 30,
+      "wind_area": 0.6
+     }
+    },
+    {
+     "code": "LLD-ST06",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 3,
+      "wind": 30,
+      "wind_area": 2
+     }
+    },
+    {
+     "code": "LLD-GP07",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5,
+      "wind": 30,
+      "wind_area": 1.8
+     }
+    },
+    {
+     "code": "LLD-EP96",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 9,
+      "arm": 6,
+      "wind": 32,
+      "wind_area": 2.4
+     }
+    },
+    {
+     "code": "LLD-MP22",
+     "category": "monitor-pole",
+     "p": {
+      "height": 5,
+      "arm": 1.5,
+      "wind": 30,
+      "wind_area": 0.12
+     }
+    },
+    {
+     "code": "LLD-MP23",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 0.22
+     }
+    },
+    {
+     "code": "LLD-MP24",
+     "category": "monitor-pole",
+     "p": {
+      "height": 4.5,
+      "arm": 1,
+      "wind": 30,
+      "wind_area": 0.15
+     }
+    },
+    {
+     "code": "LLD-SP23",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 2.5,
+      "wind": 30,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST21",
+     "category": "sign-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST22",
+     "category": "sign-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 35,
+      "wind_area": 4.5
+     }
+    },
+    {
+     "code": "LLD-GP21",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 35,
+      "wind_area": 0.7
+     }
+    },
+    {
+     "code": "LLD-GP22",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 32,
+      "wind_area": 1.6
+     }
+    },
+    {
+     "code": "LLD-SG24",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 4,
+      "wind": 30,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP25",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7.5,
+      "arm": 5,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-EP26",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 8,
+      "arm": 4,
+      "wind": 36,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP27",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7,
+      "arm": 4,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-AC23",
+     "category": "ai-capture",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 40,
+      "wind_area": 1.1
+     }
+    }
+   ],
+   "inputs": {
+    "type": "all",
+    "K": 1,
+    "alpha": 0.3,
+    "zmin": 10,
+    "bz": 1.5,
+    "ma": 1.3,
+    "arm": 1,
+    "area": 0.5,
+    "v0": 50
+   },
+   "expected": {
+    "rows": [
+     {
+      "code": "LLD-MP24",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": false,
+      "Mk": 6.855468750000001
+     },
+     {
+      "code": "LLD-MP22",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": false,
+      "Mk": 7.617187500000001
+     },
+     {
+      "code": "LLD-MP23",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": false,
+      "Mk": 9.140625000000002
+     },
+     {
+      "code": "LLD-ST21",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 9.902343750000002
+     },
+     {
+      "code": "LLD-SV06",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 9.140625000000002
+     },
+     {
+      "code": "LLD-SP23",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 9.140625000000002
+     },
+     {
+      "code": "LLD-ST06",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 9.140625000000002
+     },
+     {
+      "code": "LLD-AC23",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 9.902343750000002
+     },
+     {
+      "code": "LLD-GP21",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 9.902343750000002
+     },
+     {
+      "code": "LLD-EP26",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 12.187500000000002
+     },
+     {
+      "code": "LLD-EP27",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": false,
+      "Mk": 10.664062500000002
+     },
+     {
+      "code": "LLD-SG24",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 9.902343750000002
+     },
+     {
+      "code": "LLD-EP25",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": false,
+      "Mk": 11.425781250000002
+     },
+     {
+      "code": "LLD-GP07",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 10.664062500000002
+     },
+     {
+      "code": "LLD-GP22",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 10.664062500000002
+     },
+     {
+      "code": "LLD-ST22",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 10.664062500000002
+     },
+     {
+      "code": "LLD-EP96",
+      "all": false,
+      "cA": true,
+      "cW": false,
+      "cS": true,
+      "Mk": 13.710937500000002
+     }
+    ]
+   }
+  },
+  {
+   "name": "over-limit: 10 m2 sign area rejects every pole",
+   "poles": [
+    {
+     "code": "LLD-SV06",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 30,
+      "wind_area": 0.6
+     }
+    },
+    {
+     "code": "LLD-ST06",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 3,
+      "wind": 30,
+      "wind_area": 2
+     }
+    },
+    {
+     "code": "LLD-GP07",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5,
+      "wind": 30,
+      "wind_area": 1.8
+     }
+    },
+    {
+     "code": "LLD-EP96",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 9,
+      "arm": 6,
+      "wind": 32,
+      "wind_area": 2.4
+     }
+    },
+    {
+     "code": "LLD-MP22",
+     "category": "monitor-pole",
+     "p": {
+      "height": 5,
+      "arm": 1.5,
+      "wind": 30,
+      "wind_area": 0.12
+     }
+    },
+    {
+     "code": "LLD-MP23",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 0.22
+     }
+    },
+    {
+     "code": "LLD-MP24",
+     "category": "monitor-pole",
+     "p": {
+      "height": 4.5,
+      "arm": 1,
+      "wind": 30,
+      "wind_area": 0.15
+     }
+    },
+    {
+     "code": "LLD-SP23",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 2.5,
+      "wind": 30,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST21",
+     "category": "sign-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST22",
+     "category": "sign-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 35,
+      "wind_area": 4.5
+     }
+    },
+    {
+     "code": "LLD-GP21",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 35,
+      "wind_area": 0.7
+     }
+    },
+    {
+     "code": "LLD-GP22",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 32,
+      "wind_area": 1.6
+     }
+    },
+    {
+     "code": "LLD-SG24",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 4,
+      "wind": 30,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP25",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7.5,
+      "arm": 5,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-EP26",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 8,
+      "arm": 4,
+      "wind": 36,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP27",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7,
+      "arm": 4,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-AC23",
+     "category": "ai-capture",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 40,
+      "wind_area": 1.1
+     }
+    }
+   ],
+   "inputs": {
+    "type": "all",
+    "K": 1,
+    "alpha": 0.3,
+    "zmin": 10,
+    "bz": 1.5,
+    "ma": 1.3,
+    "arm": 1,
+    "area": 10,
+    "v0": 30
+   },
+   "expected": {
+    "rows": [
+     {
+      "code": "LLD-MP24",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 49.359375
+     },
+     {
+      "code": "LLD-MP22",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 54.84375
+     },
+     {
+      "code": "LLD-MP23",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 65.8125
+     },
+     {
+      "code": "LLD-ST21",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 71.296875
+     },
+     {
+      "code": "LLD-SV06",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 65.8125
+     },
+     {
+      "code": "LLD-SP23",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 65.8125
+     },
+     {
+      "code": "LLD-ST06",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 65.8125
+     },
+     {
+      "code": "LLD-AC23",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 71.296875
+     },
+     {
+      "code": "LLD-GP21",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 71.296875
+     },
+     {
+      "code": "LLD-EP26",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 87.75
+     },
+     {
+      "code": "LLD-EP27",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 76.78125
+     },
+     {
+      "code": "LLD-SG24",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 71.296875
+     },
+     {
+      "code": "LLD-EP25",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 82.265625
+     },
+     {
+      "code": "LLD-GP07",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 76.78125
+     },
+     {
+      "code": "LLD-GP22",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 76.78125
+     },
+     {
+      "code": "LLD-ST22",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 76.78125
+     },
+     {
+      "code": "LLD-EP96",
+      "all": false,
+      "cA": true,
+      "cW": true,
+      "cS": false,
+      "Mk": 98.71875
+     }
+    ]
+   }
+  },
+  {
+   "name": "boundary: arm exactly equal to catalog arm is accepted (>=)",
+   "poles": [
+    {
+     "code": "LLD-SV06",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 30,
+      "wind_area": 0.6
+     }
+    },
+    {
+     "code": "LLD-ST06",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 3,
+      "wind": 30,
+      "wind_area": 2
+     }
+    },
+    {
+     "code": "LLD-GP07",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5,
+      "wind": 30,
+      "wind_area": 1.8
+     }
+    },
+    {
+     "code": "LLD-EP96",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 9,
+      "arm": 6,
+      "wind": 32,
+      "wind_area": 2.4
+     }
+    },
+    {
+     "code": "LLD-MP22",
+     "category": "monitor-pole",
+     "p": {
+      "height": 5,
+      "arm": 1.5,
+      "wind": 30,
+      "wind_area": 0.12
+     }
+    },
+    {
+     "code": "LLD-MP23",
+     "category": "monitor-pole",
+     "p": {
+      "height": 6,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 0.22
+     }
+    },
+    {
+     "code": "LLD-MP24",
+     "category": "monitor-pole",
+     "p": {
+      "height": 4.5,
+      "arm": 1,
+      "wind": 30,
+      "wind_area": 0.15
+     }
+    },
+    {
+     "code": "LLD-SP23",
+     "category": "sign-pole",
+     "p": {
+      "height": 6,
+      "arm": 2.5,
+      "wind": 30,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST21",
+     "category": "sign-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 2,
+      "wind": 32,
+      "wind_area": 1.08
+     }
+    },
+    {
+     "code": "LLD-ST22",
+     "category": "sign-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 35,
+      "wind_area": 4.5
+     }
+    },
+    {
+     "code": "LLD-GP21",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 35,
+      "wind_area": 0.7
+     }
+    },
+    {
+     "code": "LLD-GP22",
+     "category": "signal-pole",
+     "p": {
+      "height": 7,
+      "arm": 5.5,
+      "wind": 32,
+      "wind_area": 1.6
+     }
+    },
+    {
+     "code": "LLD-SG24",
+     "category": "signal-pole",
+     "p": {
+      "height": 6.5,
+      "arm": 4,
+      "wind": 30,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP25",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7.5,
+      "arm": 5,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-EP26",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 8,
+      "arm": 4,
+      "wind": 36,
+      "wind_area": 0.65
+     }
+    },
+    {
+     "code": "LLD-EP27",
+     "category": "enforcement-pole",
+     "p": {
+      "height": 7,
+      "arm": 4,
+      "wind": 32,
+      "wind_area": 0.45
+     }
+    },
+    {
+     "code": "LLD-AC23",
+     "category": "ai-capture",
+     "p": {
+      "height": 6.5,
+      "arm": 3.5,
+      "wind": 40,
+      "wind_area": 1.1
+     }
+    }
+   ],
+   "inputs": {
+    "type": "sign-pole",
+    "K": 1,
+    "alpha": 0.3,
+    "zmin": 10,
+    "bz": 1.5,
+    "ma": 1.3,
+    "arm": 3,
+    "area": 2,
+    "v0": 30
+   },
+   "expected": {
+    "rows": [
+     {
+      "code": "LLD-ST06",
+      "all": true,
+      "cA": true,
+      "cW": true,
+      "cS": true,
+      "Mk": 13.162500000000001
+     },
+     {
+      "code": "LLD-ST22",
+      "all": true,
+      "cA": true,
+      "cW": true,
+      "cS": true,
+      "Mk": 15.356250000000001
+     },
+     {
+      "code": "LLD-ST21",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 14.259375
+     },
+     {
+      "code": "LLD-SP23",
+      "all": false,
+      "cA": false,
+      "cW": true,
+      "cS": false,
+      "Mk": 13.162500000000001
+     }
+    ]
+   }
+  }
+ ],
+ "assertions": [
+  {
+   "name": "w0(40 m/s) = 1.0",
+   "fn": "w0FromV",
+   "args": [
+    40
+   ],
+   "expected": 1
+  },
+  {
+   "name": "muZ clamp",
+   "fn": "muZ",
+   "args": [
+    2,
+    1,
+    0.3,
+    10
+   ],
+   "expected": 1
+  }
+ ]
+}
