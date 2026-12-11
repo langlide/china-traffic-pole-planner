@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "中国交通杆件选型规划器 / China Traffic Pole Planner"
 type: software
-version: "1.1.0"
-date-released: "2026-12-10"
+version: "1.1.1"
+date-released: "2026-12-11"
 authors:
   - name: "江苏朗利德光电有限公司 (Jiangsu Langlide Optoelectronics Co., Ltd.)"
     website: "https://langlide.com/"

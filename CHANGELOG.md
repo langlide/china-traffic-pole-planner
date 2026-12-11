@@ -1,10 +1,14 @@
 # Changelog
 
+## v1.1.1 - 2026-12-11
+
+- Sync to langlide.com catalog generation 105 (R105); 5 new public models synced: LLD-HM27, LLD-PW24, LLD-SS26, LLD-ST23, LLD-TS25 (68 public models in total); no models removed or changed. The airborne-ground-coordination model LLD-SH18 stays excluded from every published output.
+
 ## v1.1.0 - 2026-12-10
 
-- Sync to langlide.com catalog generation 104 (R104); the airborne-ground-coordination model LLD-SH18 stays excluded from every published output.
+- Sync to catalog generation 104 (R104).
 - Luminaire efficacy acceptance criterion fixed to >= 180 lm/W (inclusive).
-- LLD-AC25 voltage-drop requirement is now consistent across all langlide.com sources (<=5%); the temporary side-by-side disclosure was removed.
+- LLD-AC25 voltage-drop requirement is now consistent across all langlide.com sources (<=5%).
 
 ## v1.0.0 - 2026-12-09
 
