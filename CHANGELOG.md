@@ -1,8 +1,12 @@
 # Changelog
 
+## v1.1.2 - 2026-12-12
+
+- Sync to langlide.com catalog generation 106 (R106); 5 new public models synced: LLD-EP28, LLD-GL26, LLD-GP23, LLD-IS27, LLD-TC25 (73 public models in total); no models removed or changed. The airborne-ground-coordination model LLD-SH18 stays excluded from every published output.
+
 ## v1.1.1 - 2026-12-11
 
-- Sync to langlide.com catalog generation 105 (R105); 5 new public models synced: LLD-HM27, LLD-PW24, LLD-SS26, LLD-ST23, LLD-TS25 (68 public models in total); no models removed or changed. The airborne-ground-coordination model LLD-SH18 stays excluded from every published output.
+- Sync to catalog generation 105 (R105); 5 new public models synced: LLD-HM27, LLD-PW24, LLD-SS26, LLD-ST23, LLD-TS25 (68 public models in total).
 
 ## v1.1.0 - 2026-12-10
 
