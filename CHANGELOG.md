@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.12 - 2026-12-22
+
+- Sync to langlide.com catalog generation 119 (R119); 7 new public models synced: LLD-HM32, LLD-IS32, LLD-MP28, LLD-PW29, LLD-SL29, LLD-TC30, LLD-TS28 (122 public models in total); no models removed. Published photometry values (peak luminous intensity, roadway average illuminance) of 6 existing models refreshed from the current catalog: LLD-HM22, LLD-HM26, LLD-HM28, LLD-HM30, LLD-HM31, LLD-SS29.
+
 ## v1.1.11 - 2026-12-21
 
 - Sync to langlide.com catalog generation 117 (R117); 3 new public models synced: LLD-AC29, LLD-EP30, LLD-SS31 (115 public models in total); no models removed or changed.
