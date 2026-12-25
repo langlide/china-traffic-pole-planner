@@ -1,5 +1,5 @@
 ---
-title: China Traffic Pole Planner v1.1.13
+title: China Traffic Pole Planner v1.1.14
 emoji: 🚦
 colorFrom: blue
 colorTo: green
@@ -10,13 +10,13 @@ license: mit
 short_description: Langlide China OEM Factory · GB/CJJ/JTG · LLD-* Spec Archive
 ---
 
-# 中国交通杆件选型规划器 / China Traffic Pole Planner v1.1.13
+# 中国交通杆件选型规划器 / China Traffic Pole Planner v1.1.14
 
 > Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive
 
-**Version: v1.1.13** · Data: langlide.com catalog generation 121 · Tests: ```node tests/golden.test.js```
+**Version: v1.1.14** · Data: langlide.com catalog generation 122 · Tests: ```node tests/golden.test.js```
 
-**中文**：依据 JTG D81《公路交通安全设施设计规范》、GB 14886《道路交通信号灯设置与安装规范》、GB 14887《道路交通信号灯》与 GA/T 系列标准，为 6 m 单悬臂交通标志杆、信号灯杆、电警/卡口抓拍杆提供选型与基础预埋接口（法兰、螺栓、分布圆、埋深、参考基础尺寸）速查，全部映射 langlide.com 真实交安 LLD-* 型号（杆件 32 个、可挂载设备 23 个）。
+**中文**：依据 JTG D81《公路交通安全设施设计规范》、GB 14886《道路交通信号灯设置与安装规范》、GB 14887《道路交通信号灯》与 GA/T 系列标准，为 6 m 单悬臂交通标志杆、信号灯杆、电警/卡口抓拍杆提供选型与基础预埋接口（法兰、螺栓、分布圆、埋深、参考基础尺寸）速查，全部映射 langlide.com 真实交安 LLD-* 型号（杆件 33 个、可挂载设备 24 个）。
 
 **English**: Static selection planner for sign poles, signal poles and enforcement/checkpoint camera poles per JTG D81, GB 14886/14887 and GA/T, listing foundation embed interfaces and linking each real LLD-* model's anchor template / DXF / load-calc sheet.
 
@@ -59,6 +59,7 @@ LLD-ST06（交通标志杆）, LLD-SP23（6米单悬臂景区园区交通指引�
 | LLD-EP28 | 7.5米双车道抓拍电警杆 / 7.5 m Dual-Lane Enforcement Pole | 7.5 | 6 | 6.5 | 35 | 440 | 8 | 24 | 1150 | [中文](https://langlide.com/products/enforcement-pole/expressway-dual-lane-cantilever) · [EN](https://langlide.com/en/products/enforcement-pole/expressway-dual-lane-cantilever) |
 | LLD-EP29 | 8米沿海主干道7米长悬臂八角电警杆 / 8 m Coastal Enforcement Pole with 7 m Arm | 8 | 7 | 7.5 | 38 | 520 | 8 | 30 | 1550 | [中文](https://langlide.com/products/enforcement-pole/coastal-long-reach-octagonal) · [EN](https://langlide.com/en/products/enforcement-pole/coastal-long-reach-octagonal) |
 | LLD-EP30 | 6.5米校园与商圈礼让行人抓拍电警杆 / 6.5 m Crosswalk Enforcement Pole | 6.5 | 3.5 | 5 | 30 | 360 | 8 | 20 | 900 | [中文](https://langlide.com/products/enforcement-pole/campus-crosswalk-short-reach) · [EN](https://langlide.com/en/products/enforcement-pole/campus-crosswalk-short-reach) |
+| LLD-EP31 | 7米双排机位十字路口抓拍电警杆 / 7 m Dual-Row Intersection Enforcement Pole | 7 | 5.5 | 6.5 | 34 | 460 | 8 | 24 | 1150 | [中文](https://langlide.com/products/enforcement-pole/dual-row-intersection-reach) · [EN](https://langlide.com/en/products/enforcement-pole/dual-row-intersection-reach) |
 | LLD-AC23 | 十字路口 48 V 自适应信号控制与闯红灯抓拍系统 / 48 V Adaptive Signal Control and Red-Light Capture System | 6.5 | 3.5 | 5 | 40 | 400 | 6 | 24 | 1000 | [中文](https://langlide.com/products/ai-capture/ac23-48v-crossroads) · [EN](https://langlide.com/en/products/ai-capture/ac23-48v-crossroads) |
 
 ## 可挂载设备 Mountable devices (signs / signal heads / controllers)
@@ -88,6 +89,7 @@ LLD-ST06（交通标志杆）, LLD-SP23（6米单悬臂景区园区交通指引�
 | LLD-AC27 | 五杆十通道快速公交优先感应与全息路口控制机柜 / Five-Pole BRT Priority and Sensor Fusion Cabinet | — | — | [中文](https://langlide.com/products/ai-capture/five-pole-brt-priority) · [EN](https://langlide.com/en/products/ai-capture/five-pole-brt-priority) |
 | LLD-AC28 | 四杆八通道高速匝道汇入防拥堵信控机柜 / Eight-Channel Ramp Merge Control Cabinet | — | — | [中文](https://langlide.com/products/ai-capture/ramp-merge-queue-detection) · [EN](https://langlide.com/en/products/ai-capture/ramp-merge-queue-detection) |
 | LLD-AC29 | 九杆十八通道港区重卡雷视联控抓拍机柜 / 18-Channel Port Truck Radar and Video Control Cabinet | — | — | [中文](https://langlide.com/products/ai-capture/port-truck-radar-trigger) · [EN](https://langlide.com/en/products/ai-capture/port-truck-radar-trigger) |
+| LLD-AC30 | 八杆十六通道环岛双核互锁全景抓拍机柜 / 16-Channel Roundabout Capture Cabinet | — | — | [中文](https://langlide.com/products/ai-capture/roundabout-panoramic-interlock) · [EN](https://langlide.com/en/products/ai-capture/roundabout-panoramic-interlock) |
 
 ## 选型规则 Selection rule
 
@@ -122,8 +124,8 @@ node tests/golden.test.js
   "url": "https://github.com/langlide/china-traffic-pole-planner",
   "license": "MIT",
   "isBasedOn": "https://langlide.com/ai/catalog.json",
-  "version": "1.1.13",
-  "dateModified": "2026-12-24",
+  "version": "1.1.14",
+  "dateModified": "2026-12-25",
   "publisher": {
     "@type": "Organization",
     "@id": "https://langlide.com/#organization",
@@ -159,9 +161,9 @@ node tests/golden.test.js
   title        = {中国交通杆件选型规划器 / China Traffic Pole Planner},
   author       = {{江苏朗利德光电有限公司} and {Jiangsu Langlide Optoelectronics Co., Ltd.}},
   year         = {2026},
-  version      = {1.1.13},
+  version      = {1.1.14},
   howpublished = {\url{https://github.com/langlide/china-traffic-pole-planner}},
-  note         = {Data source: https://langlide.com/ai/catalog.json, generation 121}
+  note         = {Data source: https://langlide.com/ai/catalog.json, generation 122}
 }
 ```
 
@@ -169,8 +171,8 @@ node tests/golden.test.js
 
 ## 数据同步 Data sync
 
-数据由 https://langlide.com/ai/catalog.json （generation **121**，release 8fba080a-5cb3-5209-877d-7c2990fe2f3b）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
-Generated from the langlide.com catalog, generation **121**; updated only when the official generation changes or new public drawings are published.
+数据由 https://langlide.com/ai/catalog.json （generation **122**，release 56406c13-3b3f-5f96-8009-f30ae71cb4d3）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
+Generated from the langlide.com catalog, generation **122**; updated only when the official generation changes or new public drawings are published.
 
 > **免责声明 / Disclaimer**：本工具/数据仅用于方案阶段的**初步估算**，不构成施工图设计，须由具备相应资质的注册结构/电气工程师按项目实际条件复核，并以正式施工图与计算书为准。工程计算仅依据中国国家/行业标准（GB 50009、GB 50017、GB 50007、GB/T 13912、CJJ 45、CJJ 89、JTG D81、GB 14886/14887、GA/T 等）。基本风速、地貌系数、βz、μs、材料与螺栓设计强度、分项系数、利用系数等均为**用户输入**，本项目不提供任何地区基本风压或未经核实的标准取值；默认值仅为可编辑的占位，须对照标准原文核对。**不表示与 EN / AASHTO / UL 等任何境外标准或认证等效**。
 >
