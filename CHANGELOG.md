@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.19 - 2026-12-30
+
+- Sync to langlide.com catalog generation 127 (R127); 5 new public models synced: LLD-MP30, LLD-PW33, LLD-SL35, LLD-TC34, LLD-TS30 (162 public models in total); no models removed or changed.
+
 ## v1.1.18 - 2026-12-29
 
 - Sync to langlide.com catalog generation 126 (R126); 5 new public models synced: LLD-AC31, LLD-EP32, LLD-HM36, LLD-SL34, LLD-SS35 (157 public models in total); no models removed or changed.
