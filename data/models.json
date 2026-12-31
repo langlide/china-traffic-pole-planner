@@ -1,7 +1,7 @@
 {
- "generation": "127",
- "release_id": "13446084-0e04-5d50-8404-cadb0f7fdcdb",
- "version": "1.1.19",
+ "generation": "128",
+ "release_id": "8c8e32af-8795-5c0a-896c-a244218df20b",
+ "version": "1.1.20",
  "source": "https://langlide.com/ai/catalog.json",
  "poles": [
   {
@@ -14,7 +14,7 @@
    "standard_en": "GB/T 13912-2020 hot-dip galvanized coatings on iron and steel",
    "url_zh": "https://langlide.com/products/surveillance-poles",
    "url_en": "https://langlide.com/en/products/surveillance-poles",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6,
     "arm": 2,
@@ -107,7 +107,7 @@
    "standard_en": "GB/T 13912-2020 hot-dip galvanized coatings on iron and steel",
    "url_zh": "https://langlide.com/products/traffic-sign-poles",
    "url_en": "https://langlide.com/en/products/traffic-sign-poles",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6,
     "arm": 3,
@@ -200,7 +200,7 @@
    "standard_en": "GB/T 13912-2020 hot-dip galvanized coatings on iron and steel",
    "url_zh": "https://langlide.com/products/traffic-signal-poles",
    "url_en": "https://langlide.com/en/products/traffic-signal-poles",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7,
     "arm": 5,
@@ -293,7 +293,7 @@
    "standard_en": "GB/T 13912-2020 hot-dip galvanized coatings on iron and steel",
    "url_zh": "https://langlide.com/products/traffic-enforcement-poles",
    "url_en": "https://langlide.com/en/products/traffic-enforcement-poles",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 9,
     "arm": 6,
@@ -386,7 +386,7 @@
    "standard_en": "GB 55001-2021 General Code for Engineering Structures | GB 55006-2021 General Code for Steel Structures | GB 50009-2012 Load Code for the Design of Building Structures | GB 50017-2017 Standard for Design of Steel Structures | GB 50205-2020 Standard for Acceptance of Construction Quality of Steel Structures | GB/T 13912-2020 Metallic Coatings — Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles — Specifications and Test Methods",
    "url_zh": "https://langlide.com/products/monitor-pole/mp22-perimeter-l-arm",
    "url_en": "https://langlide.com/en/products/monitor-pole/mp22-perimeter-l-arm",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 5,
     "arm": 1.5,
@@ -474,7 +474,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 50009-2012, GB 50017-2017, GB 50007-2011, GB 50205-2020, GB/T 700-2006, GB/T 13912-2020, GA/T 652-2017",
    "url_zh": "https://langlide.com/products/monitor-pole/mp23-dual-camera",
    "url_en": "https://langlide.com/en/products/monitor-pole/mp23-dual-camera",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6,
     "arm": 2,
@@ -564,7 +564,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021",
    "url_zh": "https://langlide.com/products/monitor-pole/mp24-community-campus",
    "url_en": "https://langlide.com/en/products/monitor-pole/mp24-community-campus",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 4.5,
     "arm": 1,
@@ -654,7 +654,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 50202-2018, GB 55008-2021, GB 50204-2015, GB 50169-2016",
    "url_zh": "https://langlide.com/products/monitor-pole/arterial-flanged-cantilever",
    "url_en": "https://langlide.com/en/products/monitor-pole/arterial-flanged-cantilever",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6.5,
     "arm": 3.5,
@@ -747,7 +747,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB/T 18226-2025, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50169-2016",
    "url_zh": "https://langlide.com/products/monitor-pole/coastal-bridge-long-reach",
    "url_en": "https://langlide.com/en/products/monitor-pole/coastal-bridge-long-reach",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7.5,
     "arm": 4,
@@ -837,7 +837,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB 50661-2011, GB 50205-2020, GB/T 700, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50202-2018, GB 50204-2015, GB 50348-2018, GB 50169-2016",
    "url_zh": "https://langlide.com/products/monitor-pole/logistics-gate-dual-camera",
    "url_en": "https://langlide.com/en/products/monitor-pole/logistics-gate-dual-camera",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 5.5,
     "arm": 1.5,
@@ -927,7 +927,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB 50205-2020, GB/T 700, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 50057-2010, GB 50169-2016, GB 50348-2018",
    "url_zh": "https://langlide.com/products/monitor-pole/plaza-crowd-facade-monitoring",
    "url_en": "https://langlide.com/en/products/monitor-pole/plaza-crowd-facade-monitoring",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6,
     "arm": 2.5,
@@ -1015,7 +1015,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55008-2021, GB 50009-2012, GB 50017-2017, GB 50007-2011, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB/T 18226-2025, GB/T 10125-2021, GB/T 9286-2021, GB 50202-2018, GB 50204-2015, GB 50169-2016",
    "url_zh": "https://langlide.com/products/monitor-pole/port-toll-salt-resistant-cantilever",
    "url_en": "https://langlide.com/en/products/monitor-pole/port-toll-salt-resistant-cantilever",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7,
     "arm": 2,
@@ -1105,7 +1105,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 700, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50202-2018, GB 50204-2015, GB 50348-2018, GB 50169-2016",
    "url_zh": "https://langlide.com/products/monitor-pole/greenway-emergency-dual-view",
    "url_en": "https://langlide.com/en/products/monitor-pole/greenway-emergency-dual-view",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 5,
     "arm": 1,
@@ -1195,7 +1195,7 @@
    "standard_en": "GB 55001-2021 General code for engineering structures; GB 55006-2021 General code for steel structures; GB 55003-2021 General code for building and municipal foundations; GB 50009-2012 Load code for the design of building structures; GB 50017-2017 Standard for design of steel structures; GB 5768.1-2025 Road traffic signs and markings — Part 1: General; GB 5768.2-2022 Road traffic signs and markings — Part 2: Road traffic signs; GB/T 23827-2021 Road traffic sign plate and support; GB/T 18833-2012 Retroreflective sheeting for traffic control; GB/T 13912-2020 Metallic coatings — Hot dip galvanized coatings on fabricated iron and steel articles — Specifications and test methods",
    "url_zh": "https://langlide.com/products/sign-pole/sp23",
    "url_en": "https://langlide.com/en/products/sign-pole/sp23",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6,
     "arm": 2.5,
@@ -1286,7 +1286,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021",
    "url_zh": "https://langlide.com/products/sign-pole/lld-st21",
    "url_en": "https://langlide.com/en/products/sign-pole/lld-st21",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6.5,
     "arm": 2,
@@ -1376,7 +1376,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55008-2021, GB 55011-2021, GB 50009-2012, GB 50017-2017, GB 50007-2011, GB 5768.2-2022, GB/T 23827-2021, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 50202-2018, GB 50204-2015",
    "url_zh": "https://langlide.com/products/sign-pole/lld-st22",
    "url_en": "https://langlide.com/en/products/sign-pole/lld-st22",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7,
     "arm": 5.5,
@@ -1464,7 +1464,7 @@
    "standard_en": "GB 5768.1-2025, GB 5768.2-2022, GB/T 23827-2021, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50204-2015",
    "url_zh": "https://langlide.com/products/sign-pole/short-reach-regulatory",
    "url_en": "https://langlide.com/en/products/sign-pole/short-reach-regulatory",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 5.5,
     "arm": 2,
@@ -1554,7 +1554,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB/T 23827-2021, GB 5768.2-2022, JTG D82-2009, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50202-2018, GB 50204-2015",
    "url_zh": "https://langlide.com/products/sign-pole/long-reach-interchange",
    "url_en": "https://langlide.com/en/products/sign-pole/long-reach-interchange",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7.5,
     "arm": 6.5,
@@ -1640,7 +1640,7 @@
    "standard_en": "GB 5768.2-2022, GB/T 23827-2021, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50202-2018, GB 50204-2015, GB 50169-2016",
    "url_zh": "https://langlide.com/products/sign-pole/freight-yard-single-cantilever",
    "url_en": "https://langlide.com/en/products/sign-pole/freight-yard-single-cantilever",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6.5,
     "arm": 3.5,
@@ -1730,7 +1730,7 @@
    "standard_en": "GB 5768.2-2022, GB/T 23827-2021, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB/T 18226-2025, GB/T 10125-2021, GB/T 9286-2021, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50204-2015",
    "url_zh": "https://langlide.com/products/sign-pole/coastal-twin-arm-guide",
    "url_en": "https://langlide.com/en/products/sign-pole/coastal-twin-arm-guide",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6,
     "arm": 4,
@@ -1818,7 +1818,7 @@
    "standard_en": "GB 5768.2-2022, GB/T 23827-2021, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 50202-2018, GB 55008-2021, GB 50204-2015",
    "url_zh": "https://langlide.com/products/sign-pole/six-lane-directional-cantilever",
    "url_en": "https://langlide.com/en/products/sign-pole/six-lane-directional-cantilever",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7,
     "arm": 6,
@@ -1899,6 +1899,99 @@
    }
   },
   {
+   "code": "LLD-ST28",
+   "category": "sign-pole",
+   "pillar": "traffic",
+   "name_zh": "7.5米校园医院双横梁警示导向标志杆",
+   "name_en": "7.5 m Campus and Hospital F-Arm Sign Pole",
+   "standard_zh": "GB 5768.1-2025、GB 5768.2-2022、GB/T 23827-2021、GB/T 18833-2012、GB 55001-2021、GB 50009-2012、GB 55006-2021、GB 50017-2017、GB/T 1591、GB 50661-2011、GB 50205-2020、GB/T 13912-2020、GB 55003-2021、GB 50007-2011、GB 50202-2018、GB 50204-2015",
+   "standard_en": "GB 5768.1-2025, GB 5768.2-2022, GB/T 23827-2021, GB/T 18833-2012, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 50202-2018, GB 50204-2015",
+   "url_zh": "https://langlide.com/products/sign-pole/campus-hospital-twin-rail",
+   "url_en": "https://langlide.com/en/products/sign-pole/campus-hospital-twin-rail",
+   "generation": "128",
+   "p": {
+    "height": 7.5,
+    "arm": 4.5,
+    "wall": 6.5,
+    "wind": 36,
+    "flange": 460,
+    "flange_thick": 25,
+    "bolt_count": 8,
+    "bolt_dia": 24,
+    "bolt_circle": 380,
+    "anchor_embed": 1200,
+    "anchor_grade": "45_STEEL_8.8",
+    "steel_grade": "Q355B",
+    "yield_mpa": 355,
+    "pole_section": "TAPERED_ROUND",
+    "top_dia": 150,
+    "bot_dia": 270,
+    "wind_area": 2.88,
+    "base_moment": 60,
+    "net_weight": 450
+   },
+   "units": {
+    "height": "m",
+    "arm": "m",
+    "wall": "mm",
+    "wind": "m/s",
+    "flange": "mm",
+    "flange_thick": "mm",
+    "bolt_count": "颗",
+    "bolt_dia": "mm",
+    "bolt_circle": "mm",
+    "anchor_embed": "mm",
+    "anchor_grade": "",
+    "steel_grade": "",
+    "yield_mpa": "MPa",
+    "pole_section": "",
+    "top_dia": "mm",
+    "bot_dia": "mm",
+    "wind_area": "m²",
+    "base_moment": "kN·m",
+    "net_weight": "kg"
+   },
+   "files": {
+    "anchor-template.dxf": "https://langlide.com/files/LLD-ST28/anchor-template.dxf",
+    "en.md": "https://langlide.com/files/LLD-ST28/en.md",
+    "en.pdf": "https://langlide.com/files/LLD-ST28/en.pdf",
+    "engineering-pack-v3.zip": "https://langlide.com/files/LLD-ST28/engineering-pack-v3.zip",
+    "engineering-pack-v4.zip": "https://langlide.com/files/LLD-ST28/engineering-pack-v4.zip",
+    "engineering-pack.zip": "https://langlide.com/files/LLD-ST28/engineering-pack.zip",
+    "load-calc.xlsx": "https://langlide.com/files/LLD-ST28/load-calc.xlsx",
+    "model-3d.obj": "https://langlide.com/files/LLD-ST28/model-3d.obj",
+    "model-bim.ifc": "https://langlide.com/files/LLD-ST28/model-bim.ifc",
+    "outline.dxf": "https://langlide.com/files/LLD-ST28/outline.dxf",
+    "outline.svg": "https://langlide.com/files/LLD-ST28/outline.svg",
+    "spec-content.json": "https://langlide.com/files/LLD-ST28/spec-content.json",
+    "spec-dataset.json": "https://langlide.com/files/LLD-ST28/spec-dataset.json",
+    "tender-spec-en.docx": "https://langlide.com/files/LLD-ST28/tender-spec-en.docx",
+    "tender-spec-zh.docx": "https://langlide.com/files/LLD-ST28/tender-spec-zh.docx",
+    "zh.md": "https://langlide.com/files/LLD-ST28/zh.md",
+    "zh.pdf": "https://langlide.com/files/LLD-ST28/zh.pdf"
+   },
+   "structure": {
+    "foundH": 1850,
+    "foundW": 2250,
+    "embedDepthMm": 1200,
+    "boltGrade": "8.8",
+    "boltLenMm": 1320,
+    "boltCount": 8,
+    "boltDiaMm": 24,
+    "flangeThickMm": 25,
+    "gussetCount": 8,
+    "sections": 2,
+    "poleStyle": "f_arm",
+    "matingFlange": true,
+    "matingBoltCount": 8,
+    "matingBoltDiaMm": 20,
+    "matingFlangeDiaMm": 330,
+    "doorH": 0,
+    "doorW": 0,
+    "doorSillMm": 0
+   }
+  },
+  {
    "code": "LLD-GP21",
    "category": "signal-pole",
    "pillar": "traffic",
@@ -1908,7 +2001,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021",
    "url_zh": "https://langlide.com/products/signal-pole/lld-gp21",
    "url_en": "https://langlide.com/en/products/signal-pole/lld-gp21",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6.5,
     "arm": 3.5,
@@ -2001,7 +2094,7 @@
    "standard_en": "GB 14886-2016, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 50202-2018, GB 50204-2015, GB 50169-2016",
    "url_zh": "https://langlide.com/products/signal-pole/lld-gp22",
    "url_en": "https://langlide.com/en/products/signal-pole/lld-gp22",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7,
     "arm": 5.5,
@@ -2091,7 +2184,7 @@
    "standard_en": "GB 14886-2016, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 700, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50202-2018, GB 50204-2015, GB/T 3098.1-2010, GB 50169-2016",
    "url_zh": "https://langlide.com/products/signal-pole/compact-tee-junction",
    "url_en": "https://langlide.com/en/products/signal-pole/compact-tee-junction",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6,
     "arm": 3,
@@ -2181,7 +2274,7 @@
    "standard_en": "GB 14886-2016, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50204-2015, GB 50169-2016",
    "url_zh": "https://langlide.com/products/signal-pole/wide-intersection-long-reach",
    "url_en": "https://langlide.com/en/products/signal-pole/wide-intersection-long-reach",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 8,
     "arm": 8,
@@ -2272,7 +2365,7 @@
    "standard_en": "GB 14886-2016, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB/T 18226-2025, GB 55003-2021, GB 50007-2011, GB 50202-2018, GB 50169-2016",
    "url_zh": "https://langlide.com/products/signal-pole/coastal-six-metre-cantilever",
    "url_en": "https://langlide.com/en/products/signal-pole/coastal-six-metre-cantilever",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7,
     "arm": 6,
@@ -2365,7 +2458,7 @@
    "standard_en": "GB 14886-2016, GB 50009-2012, GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55008-2021, GB 50017-2017, GB 50007-2011, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 50202-2018, GB 50169-2016",
    "url_zh": "https://langlide.com/products/signal-pole/bus-priority-radar-ready",
    "url_en": "https://langlide.com/en/products/signal-pole/bus-priority-radar-ready",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6.5,
     "arm": 5,
@@ -2455,7 +2548,7 @@
    "standard_en": "GB 14886-2016, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB 50661-2011, GB 50205-2020, GB/T 1591, GB/T 1231-2024, JGJ 82-2011, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50202-2018, GB 50169-2016",
    "url_zh": "https://langlide.com/products/signal-pole/commercial-intersection-multiphase",
    "url_en": "https://langlide.com/en/products/signal-pole/commercial-intersection-multiphase",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7.5,
     "arm": 6.5,
@@ -2548,7 +2641,7 @@
    "standard_en": "GB 14886-2016 Specifications for Road Traffic Signal Setting and Installation / GB 55001-2021 General Code for Engineering Structures / GB 55006-2021 General Code for Steel Structures / GB 50009-2012 Load Code for the Design of Building Structures / GB 50017-2017 Standard for Design of Steel Structures / GB 55003-2021 General Code for Foundations of Buildings and Municipal Engineering / GB/T 13912-2020 Metallic Coatings — Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles — Specifications and Test Methods",
    "url_zh": "https://langlide.com/products/signal-pole/signal-pole-sg24",
    "url_en": "https://langlide.com/en/products/signal-pole/signal-pole-sg24",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6.5,
     "arm": 4,
@@ -2639,7 +2732,7 @@
    "standard_en": "GB 55001-2021 General Code for Engineering Structures; GB 55006-2021 General Code for Steel Structures; GB 50009-2012 Load Code for the Design of Building Structures; GB 50017-2017 Standard for Design of Steel Structures; GB 50205-2020 Standard for Acceptance of Construction Quality of Steel Structures; GB/T 1591-2018 High Strength Low Alloy Structural Steels; GB/T 13912-2020 Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles — Specifications and Test Methods",
    "url_zh": "https://langlide.com/products/enforcement-pole/ep25-dual-lane",
    "url_en": "https://langlide.com/en/products/enforcement-pole/ep25-dual-lane",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7.5,
     "arm": 5,
@@ -2730,7 +2823,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55024-2022",
    "url_zh": "https://langlide.com/products/enforcement-pole/ep26-compact-crossarm",
    "url_en": "https://langlide.com/en/products/enforcement-pole/ep26-compact-crossarm",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 8,
     "arm": 4,
@@ -2823,7 +2916,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 700, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50204-2015, GB 55024-2022, GB 50169-2016",
    "url_zh": "https://langlide.com/products/enforcement-pole/ep27-four-metre-arm",
    "url_en": "https://langlide.com/en/products/enforcement-pole/ep27-four-metre-arm",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7,
     "arm": 4,
@@ -2913,7 +3006,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55008-2021, GB 55011-2021, GB 55024-2022, GB 50009-2012, GB 50017-2017, GB 50007-2011, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 50202-2018, GB 50204-2015, GB 50169-2016",
    "url_zh": "https://langlide.com/products/enforcement-pole/expressway-dual-lane-cantilever",
    "url_en": "https://langlide.com/en/products/enforcement-pole/expressway-dual-lane-cantilever",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7.5,
     "arm": 6,
@@ -3003,7 +3096,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55008-2021, GB 50009-2012, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB/T 18226-2025, GB 50202-2018, GB 50204-2015, GB 50169-2016, GA/T 832-2014",
    "url_zh": "https://langlide.com/products/enforcement-pole/coastal-long-reach-octagonal",
    "url_en": "https://langlide.com/en/products/enforcement-pole/coastal-long-reach-octagonal",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 8,
     "arm": 7,
@@ -3091,7 +3184,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 700, GB 50205-2020, GB 50661-2011, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 50202-2018, GB 55008-2021, GB 50204-2015, GB 50169-2016, GA/T 832-2014",
    "url_zh": "https://langlide.com/products/enforcement-pole/campus-crosswalk-short-reach",
    "url_en": "https://langlide.com/en/products/enforcement-pole/campus-crosswalk-short-reach",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6.5,
     "arm": 3.5,
@@ -3181,7 +3274,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 50009-2012, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 50202-2018, GB 50169-2016, GA/T 496-2014, GA/T 832-2014",
    "url_zh": "https://langlide.com/products/enforcement-pole/dual-row-intersection-reach",
    "url_en": "https://langlide.com/en/products/enforcement-pole/dual-row-intersection-reach",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 7,
     "arm": 5.5,
@@ -3269,7 +3362,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 50202-2018, GB 50169-2016, GA/T 832-2014",
    "url_zh": "https://langlide.com/products/enforcement-pole/eight-lane-long-reach",
    "url_en": "https://langlide.com/en/products/enforcement-pole/eight-lane-long-reach",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 8,
     "arm": 9,
@@ -3357,7 +3450,7 @@
    "standard_en": "GB 14886 Specifications for Road Traffic Signal Setting and Installation, GB 14887 Road Traffic Signal Lamps, GB 25280 Road Traffic Signal Controller, GB/T 39900 General Technical Requirements for Road Traffic Signal Control Systems, GA/T 496 General Technical Specifications for Automatic Red-Light Violation Recording Systems, GB 55001 General Code for Engineering Structures, GB 50009 Load Code for the Design of Building Structures, GB 50017 Standard for Design of Steel Structures, GB/T 13912 Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles — Specifications and Test Methods",
    "url_zh": "https://langlide.com/products/ai-capture/ac23-48v-crossroads",
    "url_en": "https://langlide.com/en/products/ai-capture/ac23-48v-crossroads",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "height": 6.5,
     "arm": 3.5,
@@ -3453,7 +3546,7 @@
    "standard_en": "GB 14887 road traffic signal heads",
    "url_zh": "https://langlide.com/products/traffic-signal-lights",
    "url_en": "https://langlide.com/en/products/traffic-signal-lights",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 35,
     "steel_grade": "AL_5052",
@@ -3499,7 +3592,7 @@
    "standard_en": "GB 5768.2 traffic sign layout and GB/T 18833 reflective sheeting",
    "url_zh": "https://langlide.com/products/traffic-signs",
    "url_en": "https://langlide.com/en/products/traffic-signs",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 32,
     "steel_grade": "AL_3003_H24",
@@ -3543,7 +3636,7 @@
    "standard_en": "GA/T 508-2014 traffic countdown; Administrative Penalty Law Art. 41; GB/T 4208 IP enclosure",
    "url_zh": "https://langlide.com/products/ai-traffic-enforcement-system",
    "url_en": "https://langlide.com/en/products/ai-traffic-enforcement-system",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 35,
     "steel_grade": "SUS304",
@@ -3587,7 +3680,7 @@
    "standard_en": "GB 14887-2011 Road traffic signal lamps; GB 14886-2016 Specifications for road traffic signal setting and installation",
    "url_zh": "https://langlide.com/products/traffic-light/tl24-pedestrian-300",
    "url_en": "https://langlide.com/en/products/traffic-light/tl24-pedestrian-300",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 40,
     "steel_grade": "AL_5052",
@@ -3631,7 +3724,7 @@
    "standard_en": "GB 14887-2011, GB 14886-2016, GB/T 4208-2017",
    "url_zh": "https://langlide.com/products/traffic-light/tl25-directional-400",
    "url_en": "https://langlide.com/en/products/traffic-light/tl25-directional-400",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "steel_grade": "AL_ADC12",
     "ip": "IP65",
@@ -3671,7 +3764,7 @@
    "standard_en": "GB 14887-2011, GB 14886-2016",
    "url_zh": "https://langlide.com/products/traffic-light/tl26-full-circle-300",
    "url_en": "https://langlide.com/en/products/traffic-light/tl26-full-circle-300",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 42,
     "steel_grade": "AL_ADC12",
@@ -3713,7 +3806,7 @@
    "standard_en": "GB 14887-2011, GB 14886-2016, GB/T 4208",
    "url_zh": "https://langlide.com/products/traffic-light/ramp-entry-deep-visor",
    "url_en": "https://langlide.com/en/products/traffic-light/ramp-entry-deep-visor",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "steel_grade": "AL_ADC12",
     "ip": "IP65",
@@ -3753,7 +3846,7 @@
    "standard_en": "GB 14887-2011, GB 14886-2016, GB/T 4208, GB/T 20138-2023",
    "url_zh": "https://langlide.com/products/traffic-light/compact-gate-crossing",
    "url_en": "https://langlide.com/en/products/traffic-light/compact-gate-crossing",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "steel_grade": "AL_ADC12",
     "ip": "IP65",
@@ -3793,7 +3886,7 @@
    "standard_en": "GB 14887-2011, GB 14886-2016, GB/T 4208, GB 50009-2012",
    "url_zh": "https://langlide.com/products/traffic-light/vertical-bicycle-lane",
    "url_en": "https://langlide.com/en/products/traffic-light/vertical-bicycle-lane",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 38,
     "steel_grade": "AL_ADC12",
@@ -3835,7 +3928,7 @@
    "standard_en": "GB 14887-2011, GB 14886-2016, GB 25280-2016, GB/T 4208, GB/T 20138-2023, GB 50009-2012",
    "url_zh": "https://langlide.com/products/traffic-light/reversible-lane-cross-arrow",
    "url_en": "https://langlide.com/en/products/traffic-light/reversible-lane-cross-arrow",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 40,
     "steel_grade": "AL_ADC12",
@@ -3877,7 +3970,7 @@
    "standard_en": "GB 14887-2011, GB 14886-2016, GB/T 4208, GB/T 20138-2023, GB 50009-2012",
    "url_zh": "https://langlide.com/products/traffic-light/deep-visor-pedestrian-crossing",
    "url_en": "https://langlide.com/en/products/traffic-light/deep-visor-pedestrian-crossing",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 45,
     "steel_grade": "AL_ADC12",
@@ -3910,6 +4003,48 @@
    }
   },
   {
+   "code": "LLD-TL32",
+   "category": "traffic-light",
+   "pillar": "traffic",
+   "name_zh": "400毫米沿海主干道压铸铝三单元满屏信号灯",
+   "name_en": "400 mm Coastal Arterial Three-Aspect Signal Head",
+   "standard_zh": "GB 14887-2011、GB 14886-2016、GB/T 4208、GB/T 20138-2023、GB/T 10125-2021、GB/T 9286-2021、GB 50009-2012、GB 50303-2015",
+   "standard_en": "GB 14887-2011, GB 14886-2016, GB/T 4208, GB/T 20138-2023, GB/T 10125-2021, GB/T 9286-2021, GB 50009-2012, GB 50303-2015",
+   "url_zh": "https://langlide.com/products/traffic-light/coastal-arterial-full-circle",
+   "url_en": "https://langlide.com/en/products/traffic-light/coastal-arterial-full-circle",
+   "generation": "128",
+   "p": {
+    "wind": 44,
+    "steel_grade": "AL_ADC12",
+    "ip": "IP66",
+    "net_weight": 31
+   },
+   "units": {
+    "wind": "m/s",
+    "steel_grade": "",
+    "ip": "",
+    "net_weight": "kg"
+   },
+   "files": {
+    "en.md": "https://langlide.com/files/LLD-TL32/en.md",
+    "en.pdf": "https://langlide.com/files/LLD-TL32/en.pdf",
+    "engineering-pack-v3.zip": "https://langlide.com/files/LLD-TL32/engineering-pack-v3.zip",
+    "engineering-pack-v4.zip": "https://langlide.com/files/LLD-TL32/engineering-pack-v4.zip",
+    "engineering-pack.zip": "https://langlide.com/files/LLD-TL32/engineering-pack.zip",
+    "interface-spec.xlsx": "https://langlide.com/files/LLD-TL32/interface-spec.xlsx",
+    "model-3d.obj": "https://langlide.com/files/LLD-TL32/model-3d.obj",
+    "model-bim.ifc": "https://langlide.com/files/LLD-TL32/model-bim.ifc",
+    "outline.dxf": "https://langlide.com/files/LLD-TL32/outline.dxf",
+    "outline.svg": "https://langlide.com/files/LLD-TL32/outline.svg",
+    "spec-content.json": "https://langlide.com/files/LLD-TL32/spec-content.json",
+    "spec-dataset.json": "https://langlide.com/files/LLD-TL32/spec-dataset.json",
+    "tender-spec-en.docx": "https://langlide.com/files/LLD-TL32/tender-spec-en.docx",
+    "tender-spec-zh.docx": "https://langlide.com/files/LLD-TL32/tender-spec-zh.docx",
+    "zh.md": "https://langlide.com/files/LLD-TL32/zh.md",
+    "zh.pdf": "https://langlide.com/files/LLD-TL32/zh.pdf"
+   }
+  },
+  {
    "code": "LLD-TS22",
    "category": "traffic-sign",
    "pillar": "traffic",
@@ -3919,7 +4054,7 @@
    "standard_en": "GB 5768.1-2025 Road traffic signs and markings — Part 1: General provisions; GB 5768.2-2022 Road traffic signs and markings — Part 2: Road traffic signs; GB/T 23827-2021 Road traffic sign plate and support; GB/T 18833-2012 Retroreflective sheeting for traffic control; GB 50009-2012 Load code for the design of building structures; GB/T 13912-2020 Hot dip galvanized coatings on fabricated iron and steel articles — Specifications and test methods",
    "url_zh": "https://langlide.com/products/traffic-sign/ts22-1500x1000",
    "url_en": "https://langlide.com/en/products/traffic-sign/ts22-1500x1000",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 32,
     "steel_grade": "AL_3003_H24",
@@ -3963,7 +4098,7 @@
    "standard_en": "GB 5768.2-2022, GB/T 23827-2021, GB/T 18833-2012, GB 55001-2021, GB 50009-2012",
    "url_zh": "https://langlide.com/products/traffic-sign/ts23-2400x1200",
    "url_en": "https://langlide.com/en/products/traffic-sign/ts23-2400x1200",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 35,
     "steel_grade": "AL_3003_H24",
@@ -4005,7 +4140,7 @@
    "standard_en": "GB 5768.1-2025, GB 5768.2-2022, GB/T 23827-2021, GB/T 18833-2012, GB/T 3880.2-2024, GB 50009-2012, GB 55001-2021, JTG D82-2009",
    "url_zh": "https://langlide.com/products/traffic-sign/ts24-1200x800",
    "url_en": "https://langlide.com/en/products/traffic-sign/ts24-1200x800",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 30,
     "steel_grade": "AL_3003_H24",
@@ -4047,7 +4182,7 @@
    "standard_en": "GB 5768.1-2025, GB 5768.2-2022, GB/T 23827-2021, GB/T 18833-2012, GB/T 3880.2-2024, GB 50009-2012, GB 55001-2021",
    "url_zh": "https://langlide.com/products/traffic-sign/interchange-wide-angle-guide",
    "url_en": "https://langlide.com/en/products/traffic-sign/interchange-wide-angle-guide",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 38,
     "steel_grade": "AL_3003_H24",
@@ -4089,7 +4224,7 @@
    "standard_en": "GB 5768.1-2025, GB 5768.2-2022, GB 45438-2025, GB/T 23827-2021, GB/T 18833-2012, GB/T 3880.2-2024, GB 50009-2012, GB 55001-2021",
    "url_zh": "https://langlide.com/products/traffic-sign/brown-scenic-direction",
    "url_en": "https://langlide.com/en/products/traffic-sign/brown-scenic-direction",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 32,
     "steel_grade": "AL_5052",
@@ -4133,7 +4268,7 @@
    "standard_en": "GB 5768.1-2025, GB 5768.2-2022, GB/T 23827-2021, GB/T 18833-2012, GB/T 3880.2-2024, GB 50009-2012, GB 55001-2021",
    "url_zh": "https://langlide.com/products/traffic-sign/compact-campus-warning",
    "url_en": "https://langlide.com/en/products/traffic-sign/compact-campus-warning",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 30,
     "steel_grade": "AL_5052",
@@ -4177,7 +4312,7 @@
    "standard_en": "GB 5768.1-2025, GB 5768.2-2022, GB/T 23827-2021, GB/T 18833-2012, GB/T 3880.2-2024, GB/T 18226-2025, GB/T 10125-2021, GB 50009-2012, GB 55001-2021",
    "url_zh": "https://langlide.com/products/traffic-sign/coastal-salt-resistant-guide",
    "url_en": "https://langlide.com/en/products/traffic-sign/coastal-salt-resistant-guide",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 38,
     "steel_grade": "AL_5052",
@@ -4219,7 +4354,7 @@
    "standard_en": "GB 5768.1-2025, GB 5768.2-2022, GB/T 23827-2021, GB/T 18833-2012, GB/T 3880.2-2024, GB 50009-2012, GB 55001-2021",
    "url_zh": "https://langlide.com/products/traffic-sign/intersection-lane-guide",
    "url_en": "https://langlide.com/en/products/traffic-sign/intersection-lane-guide",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 32,
     "steel_grade": "AL_3003_H24",
@@ -4261,7 +4396,7 @@
    "standard_en": "GB 5768.1-2025, GB 5768.2-2022, GB/T 23827-2021, GB/T 18833-2012, GB/T 3880.2-2024, GB 50009-2012, GB 55001-2021",
    "url_zh": "https://langlide.com/products/traffic-sign/toll-service-advance-guide",
    "url_en": "https://langlide.com/en/products/traffic-sign/toll-service-advance-guide",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "wind": 36,
     "steel_grade": "AL_3003_H24",
@@ -4303,7 +4438,7 @@
    "standard_en": "GB 25280-2016, GB/T 39900-2021, GA/T 527.4-2018, GB/T 20999-2017, GA/T 489-2016, GB/T 4208-2017",
    "url_zh": "https://langlide.com/products/ai-capture/ac24-six-pole-green-wave",
    "url_en": "https://langlide.com/en/products/ai-capture/ac24-six-pole-green-wave",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "steel_grade": "SUS304",
     "ip": "IP55"
@@ -4341,7 +4476,7 @@
    "standard_en": "GB 25280-2016, GA/T 508-2014",
    "url_zh": "https://langlide.com/products/ai-capture/ac25-four-pole-tidal-lane",
    "url_en": "https://langlide.com/en/products/ai-capture/ac25-four-pole-tidal-lane",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "bolt_count": 4,
     "bolt_dia": 12,
@@ -4385,7 +4520,7 @@
    "standard_en": "GB 25280-2016, GB 14886-2016, GB/T 28181-2022, GB 55024-2022, GB 50169-2016, GB/T 4208, GB/T 20138-2023",
    "url_zh": "https://langlide.com/products/ai-capture/pedestrian-yield-crossing-control",
    "url_en": "https://langlide.com/en/products/ai-capture/pedestrian-yield-crossing-control",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "bolt_count": 4,
     "bolt_dia": 12,
@@ -4427,7 +4562,7 @@
    "standard_en": "GA/T 527.4-2018, GB 25280-2016, GB/T 28181-2022, GB/T 4208, GB/T 20138-2023, GB 55024-2022, GB 50169-2016",
    "url_zh": "https://langlide.com/products/ai-capture/five-pole-brt-priority",
    "url_en": "https://langlide.com/en/products/ai-capture/five-pole-brt-priority",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "bolt_count": 4,
     "bolt_dia": 12,
@@ -4469,7 +4604,7 @@
    "standard_en": "GB 25280-2016, GB/T 28181-2022, GB 55024-2022, GB 50169-2016, IEC 60228, GB/T 4208, GB/T 20138-2023",
    "url_zh": "https://langlide.com/products/ai-capture/ramp-merge-queue-detection",
    "url_en": "https://langlide.com/en/products/ai-capture/ramp-merge-queue-detection",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "bolt_count": 4,
     "bolt_dia": 12,
@@ -4511,7 +4646,7 @@
    "standard_en": "GB 25280-2016, GA/T 496-2014, GA/T 832-2014, GB/T 28181-2022, GB/T 4208, GB/T 10125-2021, GB 55024-2022, GB 50169-2016",
    "url_zh": "https://langlide.com/products/ai-capture/port-truck-radar-trigger",
    "url_en": "https://langlide.com/en/products/ai-capture/port-truck-radar-trigger",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "bolt_count": 4,
     "bolt_dia": 12,
@@ -4551,7 +4686,7 @@
    "standard_en": "GB 25280-2016, GA/T 832-2014, GB/T 28181-2022, GB 55024-2022, GB 50169-2016, GB/T 4208, GB/T 20138-2023",
    "url_zh": "https://langlide.com/products/ai-capture/roundabout-panoramic-interlock",
    "url_en": "https://langlide.com/en/products/ai-capture/roundabout-panoramic-interlock",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "bolt_count": 4,
     "bolt_dia": 12,
@@ -4593,7 +4728,7 @@
    "standard_en": "GB/T 4208, GB/T 20138-2023, GB 55024-2022, GB 50303-2015, GB 50169-2016, GB/T 28181-2022, GA/T 832-2014",
    "url_zh": "https://langlide.com/products/ai-capture/unsignalized-junction-radar-warning",
    "url_en": "https://langlide.com/en/products/ai-capture/unsignalized-junction-radar-warning",
-   "generation": "127",
+   "generation": "128",
    "p": {
     "bolt_count": 4,
     "bolt_dia": 12,
